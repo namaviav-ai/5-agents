@@ -22,3 +22,11 @@
 **נבחר:** ThinkBook 16 G9 כחלופה ל-16". לא נבחרה חלופה מאומתת ל-14". אתרים ישראליים נחסמו ב-WebFetch.
 **קובץ ב-Content:** laptop-alternatives.md
 ---
+
+## 2026-12-16 | בדיקת מחשבים ניידים אצל הייטקזון (Hightech Zone)
+**מילות מפתח:** הייטקזון, hitechzone, ThinkPad L16 Gen 3, ThinkBook 16 G9 21UR005BIV, ThinkBook 14, EliteBook 8 G1i, Dell Pro 14
+**שאילתות שנעשו:** "הייטקזון Lenovo ThinkPad L16 Gen 3 Core Ultra 5 325 16GB 512GB", "hitechzone.co.il Lenovo ThinkBook 16 G9 IPL 21UR005BIV", "הייטקזון מחשב נייד ThinkBook 14 Core Ultra 5 226V מחיר", "hitechzone.co.il מחשב נייד עסקי 14 אינץ' EliteBook Dell Pro 14"; WebFetch ל-hitechzone.co.il נכשל (דומיין לא מורשה, ENOTFOUND)
+**מקורות שנמצאו:** אף תוצאה מהייטקזון. רק אתרים זרים/יצרן ו-zap (ThinkBook 14x, לא אותו דגם)
+**נבחר:** כלום - לא ניתן לאמת. נדרש לאשר דומיין hitechzone.co.il
+**קובץ ב-Content:** laptop-alternatives.md (סעיף הייטקזון)
+---
