@@ -23,3 +23,13 @@
 **נבחר:** דוח קניות לראובן. ksp.co.il ו-zap.co.il לא נפתחו (ENOTFOUND), ולכן אף מחיר לא אומת בדף מוצר. מחירים דינמיים, לחפש מחדש בכל בקשה.
 **קובץ ב-Content:** לא נשמר (מחקר קניות)
 ---
+
+## 2026-12-29 | בדיקת ניידים בבאג ובאייבורי (ללא מסך מגע, עד 5,000 ₪)
+**מילות מפתח:** Bug, Ivory, HTZone, IdeaPad Slim 5 Ultra, IdeaPad Slim 3, OmniBook 5
+**מקורות שנמצאו:**
+- [Bug - IdeaPad Slim 5 Ultra 83YV009JIV](https://www.bug.co.il/brand/lenovo/14iwc11/83yv009jiv) - נקרא בדף המוצר: 4,889 ₪
+- [Bug - IdeaPad Slim 3 16 83US005NIV](https://www.bug.co.il/brand/lenovo/16iph11/83us005niv) - נקרא בדף המוצר: 3,789 ₪
+- [Bug - OmniBook 5 16-af1000nj](https://www.bug.co.il/brand/hp/omnibook/5/16/af1000nj/silver) - נקרא בדף המוצר: 4,659 ₪
+**הערות גישה:** באג נפתח במלואו. באייבורי נפתחים דפי מוצר, דפי קטגוריה חסומים. KSP והייטקזון חוסמים פניות אוטומטיות.
+**קובץ ב-Content:** לא נשמר (מחקר קניות)
+---
